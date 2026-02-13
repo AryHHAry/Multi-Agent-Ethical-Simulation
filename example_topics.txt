@@ -1,0 +1,170 @@
+# Example Discussion Topics for Multi-Agent Ethical Simulation
+
+## Environmental Issues
+1. Diskusi kebijakan lingkungan: Apakah kita harus melarang penggunaan plastik sekali pakai?
+2. Should we prioritize economic growth or environmental protection?
+3. Is nuclear energy a viable solution to climate change?
+4. Should governments mandate electric vehicles by 2030?
+5. Carbon tax: Effective policy or economic burden?
+
+## Technology & AI
+6. Should AI be regulated by government or left to self-regulation?
+7. Is social media doing more harm than good to society?
+8. Should we ban facial recognition technology in public spaces?
+9. Do tech companies have too much power over our lives?
+10. Is cryptocurrency the future of finance or a speculative bubble?
+
+## Social & Economic
+11. Universal Basic Income: Solution or economic disaster?
+12. Should healthcare be completely free and government-funded?
+13. Is capitalism or socialism better for society?
+14. Should college education be free for everyone?
+15. Minimum wage: Should it be significantly increased?
+
+## Workplace & Culture
+16. Remote work vs office work: What's better for productivity and well-being?
+17. Should companies be required to have diversity quotas?
+18. Is the 4-day work week feasible for most industries?
+19. Should all jobs pay the same regardless of skill level?
+20. Is work-life balance a realistic expectation?
+
+## Ethics & Philosophy
+21. Should we prioritize individual freedom or collective good?
+22. Is it ethical to use animals for food and research?
+23. Should we genetically modify humans to eliminate diseases?
+24. Is privacy a fundamental right or a luxury in modern society?
+25. Do corporations have moral responsibilities beyond profit?
+
+## Politics & Governance
+26. Should social media platforms be held liable for user content?
+27. Is democracy the best form of government?
+28. Should voting be mandatory for all citizens?
+29. Is globalization beneficial or harmful to local communities?
+30. Should we have term limits for all political positions?
+
+## Education
+31. Should standardized testing be abolished?
+32. Is traditional education obsolete in the age of the internet?
+33. Should schools teach more life skills vs academic subjects?
+34. Is homeschooling better than traditional schooling?
+35. Should students be allowed to use AI tools like ChatGPT for homework?
+
+## Health & Safety
+36. Should vaccination be mandatory for all citizens?
+37. Is mental health as important as physical health?
+38. Should recreational drugs be legalized and regulated?
+39. Do we have the right to choose how and when we die?
+40. Should junk food be taxed to discourage consumption?
+
+## Science & Future
+41. Should we invest in space exploration or fix Earth's problems first?
+42. Is artificial general intelligence (AGI) an existential threat?
+43. Should we bring back extinct species through de-extinction?
+44. Is transhumanism (human enhancement) ethical?
+45. Should we colonize Mars?
+
+## Media & Information
+46. Should fake news be criminalized?
+47. Is cancel culture justified or harmful?
+48. Should journalists reveal their sources when ordered by courts?
+49. Do we consume too much news and information?
+50. Should children under 13 be allowed on social media?
+
+## Controversial & Thought-Provoking
+51. Is it ever justified to sacrifice one life to save many?
+52. Should we judge historical figures by modern moral standards?
+53. Is free will real or an illusion?
+54. Should we prioritize happiness or meaning in life?
+55. Is violence ever justified to create social change?
+
+## Local & Community
+56. Should neighborhoods be allowed to ban certain types of businesses?
+57. Is gentrification good or bad for communities?
+58. Should public transportation be free for everyone?
+59. Are gated communities good for society?
+60. Should we preserve historical buildings or prioritize new development?
+
+## Food & Agriculture
+61. Should we transition to lab-grown meat?
+62. Is organic food worth the extra cost?
+63. Should GMOs be banned or embraced?
+64. Is it ethical to keep animals in captivity for food production?
+65. Should we move toward a global plant-based diet?
+
+## Religion & Spirituality
+66. Should religion play a role in government policy?
+67. Is science and religion compatible?
+68. Should religious institutions pay taxes?
+69. Is spirituality necessary for human well-being?
+70. Should religious symbols be banned in public schools?
+
+## Art & Culture
+71. Can AI-generated art be considered real art?
+72. Should art be censored if it's offensive?
+73. Is pop culture dumbing down society?
+74. Should we preserve traditional cultures or embrace globalization?
+75. Is modern art overrated?
+
+## Sports & Recreation
+76. Should esports be considered real sports?
+77. Is competitive sports good for children's development?
+78. Should performance-enhancing drugs be allowed in sports?
+79. Are professional athletes overpaid?
+80. Should extreme sports be banned due to safety concerns?
+
+## Family & Relationships
+81. Is marriage an outdated institution?
+82. Should parents be licensed before having children?
+83. Is having children in today's world ethical?
+84. Should extended families live together?
+85. Is monogamy natural for humans?
+
+## Urban Planning
+86. Should cities ban cars from downtown areas?
+87. Is high-density housing better than suburban sprawl?
+88. Should all buildings be required to be accessible to disabled people?
+89. Are smart cities the future or a privacy nightmare?
+90. Should we invest more in parks or infrastructure?
+
+## Consumer & Lifestyle
+91. Is minimalism the answer to overconsumption?
+92. Should planned obsolescence be illegal?
+93. Are subscription services better than ownership?
+94. Should luxury goods be taxed higher?
+95. Is fast fashion destroying the environment?
+
+## Justice & Law
+96. Should prisons focus on punishment or rehabilitation?
+97. Is the death penalty ever justified?
+98. Should marijuana be fully legalized?
+99. Are restorative justice programs effective?
+100. Should juveniles ever be tried as adults?
+
+---
+
+## How to Use These Topics
+
+1. **Copy any topic** into the Streamlit app
+2. **Modify as needed** for your specific context
+3. **Combine topics** for complex discussions
+4. **Create variations** to test different framings
+5. **Add context** for more nuanced simulations
+
+## Tips for Choosing Topics
+
+- **Controversial topics** create more dynamic interactions
+- **Balanced topics** allow for multiple perspectives
+- **Local topics** can be more relatable to agents
+- **Abstract topics** test philosophical reasoning
+- **Practical topics** ground discussions in reality
+
+## Creating Custom Topics
+
+Format: `[Context/Category]: [Main Question]`
+
+Examples:
+- "Environmental Policy: Should we ban single-use plastics?"
+- "Tech Ethics: Is AI regulation necessary?"
+- "Social Issue: Should healthcare be free?"
+
+Make it **specific** and **debatable** for best results!
